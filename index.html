@@ -542,13 +542,20 @@
     <div class="how-block">
       <div class="how-num">01</div>
       <div class="how-content">
-        <h3>まず、自分を推す</h3>
-        <p>登録したら、今日の気持ちをFeeling Logに記録しよう。推し活の感想でも、日常のひとことでも、なんでもOK。自分の「好き」や感情を大切にすることが、すべてのはじまり。</p>
-        <div class="how-sub">
-          <div class="how-step"><span class="how-step-icon">📲</span> アプリをダウンロードして登録</div>
-          <div class="how-step"><span class="how-step-icon">🌟</span> 今日の気持ち（Feeling）を記録する</div>
-          <div class="how-step"><span class="how-step-icon">📖</span> 積み重ねが自分だけの成長ログになる</div>
+      <h3>まず、自分を推す</h3>
+      <p>登録したら、今日の気持ちをFeeling Logに記録しよう。推し活の感想でも、日常のひとことでも、なんでもOK。自分の「好き」や感情を大切にすることが、すべてのはじまり。</p>
+      <div class="how-sub">
+        <div class="how-step" onclick="this.nextElementSibling.style.display=this.nextElementSibling.style.display==='none'?'flex':'none'" style="cursor:pointer;">
+          <span class="how-step-icon">📲</span> アプリのインストール方法 ▼
         </div>
+        <div style="display:none; flex-direction:column; gap:8px; margin-left:16px; padding:12px; background:var(--pink-l); border-radius:12px; font-size:13px;">
+          <div><strong>📱 iPhone（Safari）</strong><br>osidou.com を開く → 共有ボタン → 「ホーム画面に追加」</div>
+          <div><strong>🤖 Android（Chrome）</strong><br>osidou.com を開く → メニュー（︙）→「アプリをインストール」</div>
+          <div><strong>💻 PC（Chrome）</strong><br>アドレスバー右端の インストールアイコンをクリック</div>
+        </div>
+        <div class="how-step"><span class="how-step-icon">🌟</span> 今日の気持ち（Feeling）を記録する</div>
+        <div class="how-step"><span class="how-step-icon">📖</span> 積み重ねが自分だけの成長ログになる</div>
+      </div>
       </div>
     </div>
 
@@ -681,10 +688,6 @@
   <h2>まず、自分を<br>推そう。</h2>
   <p>好きなことを大切に。気持ちを記録する。<br>そこから、同じ「好き」を持つ仲間が見つかる。</p>
   <a href="#" class="btn-primary" style="background:var(--white);color:var(--pink);border-color:var(--white);font-size:17px;padding:18px 48px;display:inline-block;margin-bottom:32px;">無料ではじめる →</a>
-  <div class="store-badges">
-    <a href="#" class="badge"><span>📱</span> App Store</a>
-    <a href="#" class="badge"><span>🤖</span> Google Play</a>
-  </div>
 </section>
 
 <!-- FOOTER -->
